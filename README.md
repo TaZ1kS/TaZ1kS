@@ -1,9 +1,5 @@
 <div align="center">
 
-[![English](https://img.shields.io/badge/Language-English-0052CC?style=for-the-badge)](./README.md)
-[![Українська](https://img.shields.io/badge/Мова-Українська-FFD700?style=for-the-badge)](./README.uk.md)
-[![Português BR](https://img.shields.io/badge/Idioma-Português_BR-009739?style=for-the-badge)](./README.pt-BR.md)
-
 # Hi, I'm TaZ1kS (zPuPe) 👋
 
 Custom ROMs, mobile Linux ports, kernel hacking, Linux ricing & DIY hardware.
