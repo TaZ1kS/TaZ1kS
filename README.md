@@ -12,7 +12,7 @@ Custom ROMs, mobile Linux ports, kernel hacking, Linux ricing & DIY hardware.
 ---
 
 ### 🚀 What I Do
-- 📱 **Android & Mobile Linux:** Porting **Droidian**, **Ubuntu Touch**, custom ROMs & recoveries (PBRP / OrangeFox) for **Motorola Edge 20 (`berlin`)**.
+- 📱 **Android & Mobile Linux:** Porting **Droidian**,**Postmarket OS**, **Ubuntu Touch**, custom ROMs & PBRP for **Motorola Edge 20 (`berlin`)**.
 - 🐧 **Linux Desktop:** Daily driving **Void Linux + Hyprland**, writing automation scripts & ricing.
 - 🔧 **Hardware & Reverse Engineering:** USB HID tools, ESP32 DIY projects, Python & Rust utilities.
 
